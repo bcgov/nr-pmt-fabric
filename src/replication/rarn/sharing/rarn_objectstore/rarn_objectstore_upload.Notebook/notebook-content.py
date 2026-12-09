@@ -125,6 +125,7 @@ JOIN rarn_sharing.rar_stream_type_cds rstc
 JOIN rarn_sharing.rar_dfo_area_cds rdac
     ON rda.DFO_AREA_CODE = rdac.DFO_AREA_CODE
     AND rda.DEV_ASSESSMENT_ID >= '5958'
+      ORDER BY FILE_ID ASC;
    """)
 
     print(f"Retrieved {df.count()} rows")
